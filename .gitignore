@@ -1,0 +1,23 @@
+# Node modules
+node_modules/
+
+# Environment variables
+.env
+
+# Logs
+logs
+*.log
+
+# OS files
+.DS_Store
+__MACOSX/
+
+# Build folders
+dist/
+build/
+
+# Zip files
+*.zip
+
+# Screenshots (optional)
+screenshot/

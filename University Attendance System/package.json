@@ -1,0 +1,17 @@
+{
+  "name": "university-attendance-system",
+  "version": "1.0.0",
+  "description": "University Attendance Management System",
+  "private": true,
+  "workspaces": [
+    "backend",
+    "frontend"
+  ],
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
